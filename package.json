@@ -1,0 +1,14 @@
+{
+  "name": "graphql-lab-1",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "@graphql-tools/schema": "^10.0.33",
+    "express": "^4.21.0",
+    "graphql": "^16.9.0",
+    "graphql-http": "^1.22.0"
+  }
+}
